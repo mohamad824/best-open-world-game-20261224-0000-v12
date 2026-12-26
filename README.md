@@ -1,10 +1,10 @@
 # Horizon Drift — The Eight Bells of Aurel
 
 [![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
-[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v11/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
-[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v11/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v12/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mohamad824/best-open-world-game-20261224-0000-v12/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
-v11 full-3D cover — rider galloping over arched wooden bridge toward castle landmark at sunset, timber village with rotating windmill, elder dialog, circular minimap, quest panel and controls HUD; boss arena with ember golem; map and inventory screens.
+v12 full-3D cover — face visible 3/4, circlet on hair, deep crimson cape, deep green pines, elder NPC at bridge; — rider galloping over arched wooden bridge toward castle landmark at sunset, timber village with rotating windmill, elder dialog, circular minimap, quest panel and controls HUD; boss arena with ember golem; map and inventory screens.
 
 ## Run
 

@@ -627,12 +627,12 @@
     // foreground pines
 function pine(x, z, sc) {
       var tr = cyl(g, 0.22 * sc, 4 * sc, mat(0x6a4a32, { roughness: 0.9 }), x, ctx.baseY(x, z) + 2 * sc, z);
-      var pm = mat(0x17785c, { flatShading: true });
+      var pm = mat(0x0a4a2e, { flatShading: true });
       cone(g, 2.1 * sc, 2 * sc, pm, x, ctx.baseY(x, z) + 3.2 * sc + 1 * sc, z);
       cone(g, 1.5 * sc, 1.8 * sc, pm, x, ctx.baseY(x, z) + 4.4 * sc + 0.9 * sc, z);
       cone(g, 0.9 * sc, 1.4 * sc, pm, x, ctx.baseY(x, z) + 5.4 * sc + 0.7 * sc, z);
-      cone(g, 1.0 * sc, 0.4 * sc, mat(0x1e8a64, { flatShading: true }), x, ctx.baseY(x, z) + 4.2 * sc + 1 * sc, z);
-      cone(g, 0.7 * sc, 0.3 * sc, mat(0x146650, { flatShading: true }), x, ctx.baseY(x, z) + 5.2 * sc + 0.9 * sc, z);
+      cone(g, 1.0 * sc, 0.4 * sc, mat(0x0e5c38, { flatShading: true }), x, ctx.baseY(x, z) + 4.2 * sc + 1 * sc, z);
+      cone(g, 0.7 * sc, 0.3 * sc, mat(0x083d26, { flatShading: true }), x, ctx.baseY(x, z) + 5.2 * sc + 0.9 * sc, z);
     }
     pine(-639.5, -391, 1.4);
     pine(-620.5, -392, 1.3);
@@ -994,9 +994,9 @@ function pine(x, z, sc) {
   // ================================================================ chunk 3: village, windmill, trees
   function coverChunk3(g, ctx) {
     var beamMat = mat(0x5a3a28, { roughness: 0.8 });
-    var creamMat = mat(0xe8dcc8, { roughness: 0.9 });
+    var creamMat = mat(0xf0d8a8, { roughness: 0.9 });
     var stoneMat = mat(0xd8c2a8, { roughness: 0.9, flatShading: true });
-    var roofT = mat(0xb06030, { map: tex('roof'), roughness: 0.9 });
+    var roofT = mat(0xb84a2e, { map: tex('roof'), roughness: 0.9 });
     var roofTeal = mat(0x14667a, { roughness: 0.9 });
     var roofBrown = mat(0x5a3a28, { roughness: 0.9 });
     var woodMat = mat(0xc98a5a, { map: tex('wood'), roughness: 0.85 });
@@ -1066,10 +1066,10 @@ function pine(x, z, sc) {
     }
 
     house(-614, -350, 0.15, 'gable', null);
-    house(-608, -342, -0.25, 'teal', true);
+    house(-608, -342, -0.25, 'gable', true);
     house(-602, -354, 0.35, 'brown', null);
     house(-616, -357, -0.45, 'gable', true);
-    house(-605, -346, 0.05, 'teal', null);
+    house(-605, -346, 0.05, 'gable', null);
     house(-611, -340, -0.15, 'brown', true);
 
     var postMat = mat(0x6a4a32, { roughness: 0.9 });
@@ -1153,7 +1153,7 @@ function pine(x, z, sc) {
       }
     });
 
-    var beamMat = mat(0xa07048, { roughness: 0.9 });
+    var beamMat = mat(0x8a5030, { roughness: 0.9 });
     var wmX = -603, wmZ = -350, wmBy = ctx.baseY(wmX, wmZ);
     var wm = new THREE.Group();
     wm.position.set(wmX, wmBy, wmZ);
@@ -1197,7 +1197,7 @@ function pine(x, z, sc) {
       sc = sc || 1;
       var byp = ctx.baseY(x, z);
       cyl(g, 0.22 * sc, 4 * sc, mat(0x6a4a32, { roughness: 0.9 }), x, byp + 2 * sc, z);
-      var pm = mat(0x17785c, { flatShading: true });
+      var pm = mat(0x0a4a2e, { flatShading: true });
       cone(g, 2.1 * sc, 2 * sc, pm, x, byp + 3.2 * sc + 1 * sc, z);
       cone(g, 1.5 * sc, 1.8 * sc, pm, x, byp + 4.4 * sc + 0.9 * sc, z);
       cone(g, 0.9 * sc, 1.4 * sc, pm, x, byp + 5.4 * sc + 0.7 * sc, z);
@@ -1207,7 +1207,7 @@ function pine(x, z, sc) {
       sc = sc || 1;
       var byr = ctx.baseY(x, z);
       cyl(g, 0.18 * sc, 3 * sc, mat(0x6a4a32, { roughness: 0.9 }), x, byr + 1.5 * sc, z);
-      sph(g, 1.4 * sc, mat(0x2e7d32, { flatShading: true }), x, byr + 4 * sc, z);
+      sph(g, 1.4 * sc, mat(0x256b2e, { flatShading: true }), x, byr + 4 * sc, z);
       shadowDisc(g, x, byr, z, 1.4 * sc);
     }
     var pinePts = [-662, -350, -664, -340, -666, -332, -668, -358, -658, -360,
@@ -1361,10 +1361,10 @@ function pine(x, z, sc) {
       cone(horse, 0.12, 0.6, mat(0x4a3523), 0, tyVal, tzVal, Math.sin(ti) * 0.5, 0, 0);
     }
 
-    // saddle blanket box(1.35,0.14,1.25) crimson 0xa02038 at (0,2.72,-0.05) + side panels crimson, gold trim thin bottom strip only
-    box(horse, 1.35, 0.14, 1.25, mat(0xa02038), 0, 2.72, -0.05, 0, 0, 0);
-    box(horse, 0.08, 0.62, 1.1, mat(0xa02038), -0.68, 2.42, -0.05, 0, 0, 0);
-    box(horse, 0.08, 0.62, 1.1, mat(0xa02038), 0.68, 2.42, -0.05, 0, 0, 0);
+    // saddle blanket box(1.35,0.14,1.25) crimson 0x5e0a1e at (0,2.72,-0.05) + side panels crimson, gold trim thin bottom strip only
+    box(horse, 1.35, 0.14, 1.25, mat(0x5e0a1e), 0, 2.72, -0.05, 0, 0, 0);
+    box(horse, 0.08, 0.62, 1.1, mat(0x5e0a1e), -0.68, 2.42, -0.05, 0, 0, 0);
+    box(horse, 0.08, 0.62, 1.1, mat(0x5e0a1e), 0.68, 2.42, -0.05, 0, 0, 0);
     box(horse, 0.08, 0.06, 1.1, mat(0xffd700), -0.68, 2.14, -0.05, 0, 0, 0);
     box(horse, 0.08, 0.06, 1.1, mat(0xffd700), 0.68, 2.14, -0.05, 0, 0, 0);
     // saddle box(0.85,0.22,0.95) leather 0x6a3a20 (0,2.86,-0.05)
@@ -1385,7 +1385,7 @@ function pine(x, z, sc) {
     // torso cyl r0.36 len0.78 teal-blue 0x1e6f8e at (0,0.68,0) slight rx -0.12
     var torso = cyl(rider, 0.36, 0.78, mat(0x1e6f8e), 0, 0.68, 0, -0.12, 0, 0);
     // breastplate sph scaled(1,1.15,0.72) steel-blue 0x3a7ca8 (0,0.72,0.1)
-    sph(rider, 1, 1.15, 0.72, mat(0x3a7ca8), 0, 0.72, 0.1, 0, 0, 0);
+    var breastplate = sph(rider, 0.4, mat(0x3a7ca8), 0, 0.72, 0.18);
     // chest gem sph r0.11 emissive cyan (0,0.82,0.4)
     new THREE.Mesh(new THREE.SphereGeometry(0.11, 8, 8), mat(0x00ffff, { emissive: 0x00ffff, emissiveIntensity: 2 })).position.set(0, 0.82, 0.4);
     // gold trim torus r0.37 tube0.035 rx=PI/2 (0,0.38,0)
@@ -1399,10 +1399,10 @@ function pine(x, z, sc) {
     // Head group (0,1.42,0.02) rotation.y=0.55 (face 3/4 toward camera which is behind-left)
     var headGrp = new THREE.Group();
     headGrp.position.set(0, 1.42, 0.02);
-    headGrp.rotation.y = 2.35;
+    headGrp.rotation.y = 3.0;
     rider.add(headGrp);
     // face sph r0.34 skin 0xe8b088
-    sph(headGrp, 0.34, mat(0xe8b088), 0, 0, 0, 0, 0, 0);
+    sph(headGrp, 0.36, mat(0xe8b088), 0, 0, 0, 0, 0, 0);
     // eyes sph r0.045 dark (±0.12,0.03,0.3)+glints
     sph(headGrp, 0.045, mat(0x1a1a1a), -0.12, 0.03, 0.3, 0, 0, 0);
     sph(headGrp, 0.045, mat(0x1a1a1a), 0.12, 0.03, 0.3, 0, 0, 0);
@@ -1419,29 +1419,28 @@ function pine(x, z, sc) {
     sph(headGrp, 0.07, mat(0xffc0cb), -0.2, -0.1, 0.26, 0, 0, 0);
     sph(headGrp, 0.07, mat(0xffc0cb), 0.2, -0.1, 0.26, 0, 0, 0);
     // hair sph r0.37 scaled(1,0.82,1) brown 0x4a2c18 at (0,0.13,-0.05) + spikes 5 cones on top swept back
-    sph(headGrp, 0.37, mat(0x4a2c18), 0, 0.13, -0.05, 0, 0, 0).scale.set(1, 0.82, 1);
-    // spikes 5 cones on top swept back
-    for (var si = 0; si < 5; si++) {
-      cone(headGrp, 0.08, 0.25, mat(0x4a2c18), 0, 0.5 + si * 0.1, 0, (si % 2 === 0 ? -0.3 : 0.3), 0, 0);
-    }
-    // headband torus r0.35 tube0.05 gold rx=1.35 + gem
-    var headband = new THREE.Mesh(new THREE.TorusGeometry(0.35, 0.05, 16, 24), mat(0xffd700));
-    headband.position.set(0, 0.75, 0);
-    headband.rotation.x = 1.35;
-    headGrp.add(headband);
+sph(headGrp, 0.37, mat(0x4a2c18), 0, 0.13, -0.1, 0, 0, 0).scale.set(1, 0.82, 1);
+for (var si = 0; si < 3; si++) {
+  cone(headGrp, 0.05, 0.12, mat(0x4a2c18), 0, 0.45 + si * 0.08, -0.05, (si % 2 === 0 ? -0.3 : 0.3), 0, 0);
+}
+// headband torus
+var headband = new THREE.Mesh(new THREE.TorusGeometry(0.36, 0.05, 16, 24), mat(0xffd700));
+headband.position.set(0, 0.26, 0);
+headband.rotation.x = 1.25;
+headGrp.add(headband);
     new THREE.Mesh(new THREE.SphereGeometry(0.05, 8, 8), mat(0x008b8b, { emissive: 0x008b8b, emissiveIntensity: 1 })).position.set(0, 0.85, 0);
     // scarf ring crimson torus r0.27 tube0.1 rx=PI/2 rider local (0,1.16,0); tails crimson boxes (0.22,0.07,0.8) (±0.16,1.02,-0.55) rx0.9
-    var scarfRing = new THREE.Mesh(new THREE.TorusGeometry(0.27, 0.1, 16, 24), mat(0xa02038));
+    var scarfRing = new THREE.Mesh(new THREE.TorusGeometry(0.27, 0.1, 16, 24), mat(0x5e0a1e));
     scarfRing.position.set(0, 1.16, 0);
     scarfRing.rotation.x = Math.PI / 2;
     rider.add(scarfRing);
-    box(rider, 0.22, 0.07, 0.8, mat(0xa02038), -0.16, 1.02, -0.55, 0.9, 0, 0);
-    box(rider, 0.22, 0.07, 0.8, mat(0xa02038), 0.16, 1.02, -0.55, 0.9, 0, 0);
+    box(rider, 0.22, 0.07, 0.8, mat(0x5e0a1e), -0.16, 1.02, -0.55, 0.9, 0, 0);
+    box(rider, 0.22, 0.07, 0.8, mat(0x5e0a1e), 0.16, 1.02, -0.55, 0.9, 0, 0);
 
     // Cape: 5 panels box(0.32,1.35,0.07) crimson behind torso z=-0.44, x -0.44..0.44 y0.42, rx base 0.38 rz fan, flutter rx
     var capePanels = [];
     for (var ci = 0; ci < 5; ci++) {
-      var panel = box(rider, 0.32, 1.35, 0.07, mat(0xa02038), -0.44 + ci * 0.22, 0.42, -0.44, 0.38, 0, (ci - 2) * 0.12);
+      var panel = box(rider, 0.32, 1.35, 0.07, mat(0x5e0a1e), -0.44 + ci * 0.22, 0.42, -0.44, 0.38, 0, (ci - 2) * 0.12);
       capePanels.push(panel);
     }
     // Gold clasps sph shoulders
@@ -1495,9 +1494,11 @@ function pine(x, z, sc) {
     // Shield on back-left: box(0.62,0.85,0.08) teal + gold border boxes + bell disc cyl r0.16 gold, at (-0.42,0.72,-0.48) ry=0.4
     var shield = new THREE.Group();
     shield.position.set(-0.42, 0.72, -0.48);
-    shield.rotation.y = 0.4;
-    rider.add(shield);
-    box(shield, 0.62, 0.85, 0.08, mat(0x008080), 0, 0, 0, 0, 0, 0);
+shield.rotation.y = 0.4;
+shield.rotation.z = 0.15;
+rider.add(shield);
+box(shield, 0.62, 0.85, 0.08, mat(0x5e0a1e), 0, 0, 0, 0, 0, 0);
+box(shield, 0.62, 0.85, 0.04, mat(0xb9c4cc), 0, 0, 0.06, 0, 0, 0);
     // gold border boxes
     box(shield, 0.1, 0.1, 0.04, mat(0xffd700), -0.25, 0.3, 0.01, 0, 0, 0);
     box(shield, 0.1, 0.1, 0.04, mat(0xffd700), 0.25, 0.3, 0.01, 0, 0, 0);
@@ -1510,22 +1511,25 @@ function pine(x, z, sc) {
     // shadow disc under horse on deck
     shadowDisc(g, -630.6, by + 1.56, -382, 2.4);
 
-    // ---- NPCs: Elder at (-634.6, baseY there, -356.5) facing camera (rotation.y=PI+0.3) ----
+    // ---- NPCs: Elder at (-634.5, baseY, -378) bridge side near hero, facing camera/hero ----
     var elder = new THREE.Group();
-    elder.position.set(-634.6, ctx.baseY(-634.6, -356.5), -356.5);
+    elder.position.set(-634.5, ctx.baseY(-634.5, -378), -378);
     elder.rotation.y = Math.PI + 0.3;
+    elder.scale.setScalar(1.35);
     g.add(elder);
     // robe cone r0.55 h1.7 teal
     cone(elder, 0.55, 1.7, mat(0x008b8b), 0, 1.0, 0, 0, 0, 0);
     // head r0.3 skin
     sph(elder, 0.3, mat(0xc19a6b), 0, 1.8, 0, 0, 0, 0);
-    // white beard cone
-    cone(elder, 0.15, 0.6, mat(0xffffff), 0, 2.2, 0, 0, 0, 0);
+    // white beard cone hangs below face
+    cone(elder, 0.15, 0.6, mat(0xffffff), 0, 1.45, 0, Math.PI, 0, 0);
     // hat cone
-    cone(elder, 0.2, 0.8, mat(0x000000), 0, 2.5, 0, 0, 0, 0);
-    // staff limb with amber orb emissive
-    cyl(elder, 0.1, 1.5, mat(0x8b4513), 0, 2.0, 0, 0, 0, 0);
-    new THREE.Mesh(new THREE.SphereGeometry(0.2, 8, 8), mat(0xffa500, { emissive: 0xffa500, emissiveIntensity: 3 })).position.set(0, 3.0, 0);
+    cone(elder, 0.2, 0.8, mat(0x000000), 0, 2.2, 0, 0, 0, 0);
+    // staff vertical beside body, amber orb on top
+    cyl(elder, 0.1, 1.5, mat(0x8b4513), 0.55, 2.0, 0, 0, 0, 0);
+    var orb = new THREE.Mesh(new THREE.SphereGeometry(0.2, 8, 8), mat(0xffa500, { emissive: 0xffa500, emissiveIntensity: 3 }));
+    orb.position.set(0.55, 2.9, 0);
+    elder.add(orb);
     // arm raised waving animated
     limb(elder, 0.05, 0, 2.2, 0, 0.5, 2.8, mat(0x8b4513));
 
